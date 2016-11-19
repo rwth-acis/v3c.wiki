@@ -29,7 +29,7 @@ Click on database and go to rights and create a new account "v3c" with hostname 
 After creating the user you need to run the script v3c.sql in your project. You can do that by copying the content to the test field in the sql tab and execute it or you can use the import tab.
 
 
-### Create Learning Layers account:
+## Create Learning Layers account:
 
 To create Learning Layers account, click [here](https://api.learning-layers.eu/account/public/NewUser). After creating your account [login here](https://api.learning-layers.eu/o/oauth2/login) and create a New client (Developer>Self-service client registration>Register a new client). In Tab **Main** enter a client name and as Redirect url enter `http://localhost:8080/src/views/login_callback.php` or if you are using xampp: `http://v3c.dev/src/views/login_callback.php`(Keep in mind, if your running the project locally, you also have to set the port to 8080. You may also choose another port by replacing the 8080 with a port of your choice). For Application Type select Web. Leave the other fields blank (for now).
 In the **Access** Tab pick implicit as Grant Types and check refresh token. For Response Types, select token, id_token and token id_token. Uncheck everything else. 
