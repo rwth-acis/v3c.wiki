@@ -23,7 +23,7 @@ SOURCE database.sql (this will run the script named 'database.sql' inside the Pr
 
 After the script is finshed, you can exit the mysql command line.
 
-### 2.Option: XAMP
+### 2.Option: XAMPP
 Start mySQL in xampp and go tp phpMyAdmin. Create a database called "v3c_database".
 Click on database and go to rights and create a new account "v3c" with hostname local. Make sure is granted the rights to the database you created.
 After creating the user you need to run the script v3c.sql in your project. You can do that by copying the content to the test field in the sql tab and execute it or you can use the import tab.
