@@ -18,4 +18,5 @@ Bookmark this page for quick access to all relevant documentation.
 * [Boost: boostde](http://role-sandbox.eu/spaces/boostde)
 * [Boost: storyeditor](http://role-sandbox.eu/spaces/storyeditor)
 * [Boost: storyviewer](http://role-sandbox.eu/spaces/storyviewer)
+* [SyncMeta](http://role-sandbox.eu/spaces/syncmeta)
 
