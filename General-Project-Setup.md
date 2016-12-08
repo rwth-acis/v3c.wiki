@@ -16,7 +16,8 @@ To create the Projects database enter your project folder and start the mysql co
 ```sql
 CREATE USER v3c; (or any other name)
 CREATE DATABASE v3c_database; (or any other name)
-grant select, insert, delete, update on v3c_database.* to 'v3c'@'localhost' identified by 'v3c';
+grant all privileges on v3c_database.* to 'v3c'@'localhost' identified by 'v3c';
+FLUSH PRIVILEGES;
 USE v3c_database; (your above created database name) 
 SOURCE database.sql (this will run the script named 'database.sql' inside the Project folder)
 ```
