@@ -10,6 +10,12 @@ Bookmark this page for quick access to all relevant documentation.
 * [Collection of ROLE Widgets](http://dbis.rwth-aachen.de/gadgets/)
 * [Programmatic Widget Creation](https://github.com/rwth-acis/syncmeta/blob/master/src/js/generate_instance.js)
 
+## Widget Development
+
+* [OpenSocial Specification](https://opensocial.atlassian.net/wiki/display/OSD/Specs)
+* [Widgets API (Google)](https://developers.google.com/gadgets/docs/gs)
+* [Best Practices for widget development](http://www.slideshare.net/RoleProject/best-practices-in-widgetdevelopment-examples-and-counterexamples)
+
 ## ROLE Spaces
 
 * [Anatomy 2.0](http://role-sandbox.eu/spaces/muc2016)
