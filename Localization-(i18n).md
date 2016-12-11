@@ -13,5 +13,5 @@ extension=php_gettext.dll
 
 ## Linux/Mac
 - If not allready installed, download and install from here:  http://ftp.gnu.org/pub/gnu/gettext/ 
-- In your php.ini make sure that the following line is not commented out:\n
+- In your php.ini make sure that the following line is not commented out:
 extension=gettext.so
