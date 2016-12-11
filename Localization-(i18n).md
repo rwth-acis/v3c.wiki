@@ -12,5 +12,6 @@ gettext uses locale settings of the system. Since you cannot change those settin
 extension=php_gettext.dll
 
 ## Linux/Mac
-In your php.ini make sure that the following line is not commented out:
+- If not allready installed, download and install from here:  http://ftp.gnu.org/pub/gnu/gettext/ 
+- In your php.ini make sure that the following line is not commented out:\n
 extension=gettext.so
