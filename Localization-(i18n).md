@@ -4,7 +4,11 @@ gettext uses locale settings of the system. Since you cannot change those settin
 
 # Installation
 ## Windows
-In your php.ini make sure that the following line is commented out:
+- Download php-gettext from here: https://launchpad.net/php-gettext
+- Unzip the download
+- In your <>/src/config/config.php enter your gettext directory:
+     $gettextinstalldir = "<gettextdirectory>/php-gettext-1.0.12/gettext.inc"; 
+- In your php.ini make sure that the following line is commented out:
 extension=php_gettext.dll
 
 ## Linux/Mac
