@@ -19,7 +19,8 @@ CREATE DATABASE v3c_database; (or any other name)
 grant all privileges on v3c_database.* to 'v3c'@'localhost' identified by 'v3c';
 FLUSH PRIVILEGES;
 USE v3c_database; (your above created database name) 
-SOURCE database.sql (this will run the script named 'database.sql' inside the Project folder)
+SOURCE v3c.sql (this will run the script named 'v3c.sql' inside the Project folder)
+SOURCE v3c-data.sql ( this will insert some dummy courses into your project. Only used for demo/testing)
 ```
 
 After the script is finshed, you can exit the mysql command line.
