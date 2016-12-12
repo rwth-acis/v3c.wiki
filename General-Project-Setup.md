@@ -33,7 +33,7 @@ After creating the user you need to run the script v3c.sql in your project. You 
 ## Create Learning Layers account:
 V3C uses Learning Layers for authorization. To use the system in its full functionality follow these steps:
 * Create a Learning Layers account:
-    create a account here https://api.learning-layers.eu/account/public/NewUser
+*    create a account here https://api.learning-layers.eu/account/public/NewUser
 * login under  https://api.learning-layers.eu/o/oauth2/login
 * Create a new Client
 * go to Developer>Self-service client registration>Register a new client
