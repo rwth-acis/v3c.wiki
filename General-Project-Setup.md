@@ -31,11 +31,23 @@ After creating the user you need to run the script v3c.sql in your project. You 
 
 
 ## Create Learning Layers account:
-
-To create Learning Layers account, click [here](https://api.learning-layers.eu/account/public/NewUser). After creating your account [login here](https://api.learning-layers.eu/o/oauth2/login) and create a New client (Developer>Self-service client registration>Register a new client). In Tab **Main** enter a client name and as Redirect url enter `http://localhost:8080/src/views/login_callback.php` or if you are using xampp: `http://v3c.dev/src/views/login_callback.php`(Keep in mind, if your running the project locally, you also have to set the port to 8080. You may also choose another port by replacing the 8080 with a port of your choice). For Application Type select Web. Leave the other fields blank (for now).
-In the **Access** Tab pick implicit as Grant Types and check refresh token. For Response Types, select token, id_token and token id_token. Uncheck everything else. 
-In the **Credential**, **Crypto**, **Other** and **JSON** tab, you can leave everything as default.
-Save the settings. After that, Learning Layers will create your users Client ID. Keep that one somewhere, so you can enter it in your Projects config file (like described below).
+V3C uses Learning Layers for authorization. To use the system in its full functionality follow these steps:
+* Create a Learning Layers account:
+** create a account here https://api.learning-layers.eu/account/public/NewUser
+** login under  https://api.learning-layers.eu/o/oauth2/login
+* Create a new Client
+** go to Developer>Self-service client registration>Register a new client
+** In Tab Main enter a client name and as Redirect url enter http://v3c.dev/src/views/login_callback.php
+** For Application Type select Web
+** Leave the other fields blank (for now)
+** In the Access Tab pick implicit as Grant Types
+** check refresh token
+** For Response Types, select token, id_token and token id_token
+** Uncheck everything else
+** In the Credential, Crypto, Other and JSON tab, you can leave everything as default
+** Save the settings
+** After that, Learning Layers will create your user’s Client ID
+** Save the Client ID somewhere, so you can enter it in your project’s config file later (like described below).
 
 ## Setup config file
 
