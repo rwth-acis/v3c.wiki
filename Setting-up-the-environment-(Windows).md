@@ -1,7 +1,10 @@
 ## General Setup
 
+You can follow the general description of [General Project Setup](General Project Setup)
+The basic steps will be:
+
 - Clone the `git` repository <https://github.com/rwth-acis/v3c> (if you haven't already)
-- Install XAMPP (if you haven't already)
+- Install XAMPP (if you haven't already) from https://www.apachefriends.org/de/index.html
 - [Register a new Learning Layers account](https://api.learning-layers.eu/account/public/NewUser)
 - [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
 - Rename `/src/config/config_placeholder.php` to `/src/config/config.php` and adjust the fields
