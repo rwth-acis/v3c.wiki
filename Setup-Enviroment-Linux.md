@@ -86,5 +86,5 @@ Remove test database and access to it? [Y/n] y
 Reload privilege tables now? [Y/n] y
 ```
 
-That's it! If you want, you can also install php storm as IDE. For getting the project running, follow the instructions in [Project Setup](Project Setup)
+That's it! If you want, you can also install php storm as IDE. For getting the project running, follow the instructions in [General Project Setup](General Project Setup)
 
