@@ -33,21 +33,21 @@ After creating the user you need to run the script v3c.sql in your project. You 
 ## Create Learning Layers account:
 V3C uses Learning Layers for authorization. To use the system in its full functionality follow these steps:
 1. Create a Learning Layers account:
-1.1. create a account here https://api.learning-layers.eu/account/public/NewUser
-1.2. login under  https://api.learning-layers.eu/o/oauth2/login
+1. 1. create a account here https://api.learning-layers.eu/account/public/NewUser
+1. 2. login under  https://api.learning-layers.eu/o/oauth2/login
 2. Create a new Client
-2.1. go to Developer>Self-service client registration>Register a new client
-2.2. In Tab Main enter a client name and as Redirect url enter http://v3c.dev/src/views/login_callback.php
-2.3. For Application Type select Web
-2.4. Leave the other fields blank (for now)
-2.5. In the Access Tab pick implicit as Grant Types
-2.6. check refresh token
-2.7. For Response Types, select token, id_token and token id_token
-2.8. Uncheck everything else
-2.9. In the Credential, Crypto, Other and JSON tab, you can leave everything as default
-2.10. Save the settings
-2.11. After that, Learning Layers will create your user’s Client ID
-2.12. Save the Client ID somewhere, so you can enter it in your project’s config file later (like described below).
+2. 1. go to Developer>Self-service client registration>Register a new client
+2. 2. In Tab Main enter a client name and as Redirect url enter http://v3c.dev/src/views/login_callback.php
+2. 3. For Application Type select Web
+2. 4. Leave the other fields blank (for now)
+2. 5. In the Access Tab pick implicit as Grant Types
+2. 6. check refresh token
+2. 7. For Response Types, select token, id_token and token id_token
+2. 8. Uncheck everything else
+2. 9. In the Credential, Crypto, Other and JSON tab, you can leave everything as default
+2. 10. Save the settings
+2. 11. After that, Learning Layers will create your user’s Client ID
+2. 12. Save the Client ID somewhere, so you can enter it in your project’s config file later (like described below).
 
 ## Setup config file
 
