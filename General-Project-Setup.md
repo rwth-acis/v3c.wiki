@@ -47,7 +47,7 @@ V3C uses Learning Layers for authorization. To use the system in its full functi
      *  In the **Credential, Crypto, Other** and **JSON tab**, you can leave everything as default
      *  Save the settings
      *  After that, Learning Layers will create your user’s **Client ID**
-     *  **Save the Client ID **somewhere, so you can enter it in your project’s config file later (like described below).
+     *  **Save the Client ID** somewhere, so you can enter it in your project’s config file later (like described below).
 
 ## Setup config file
 
