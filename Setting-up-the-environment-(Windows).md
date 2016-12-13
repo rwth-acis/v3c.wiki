@@ -29,12 +29,12 @@ The basic steps will be:
           *  **Save the Client ID** somewhere, so you can enter it in your project’s config file later (like described below).
 4. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
 5. Rename `PATH\TO\YOUR\v3c\src\config\config_placeholder.php` to `PATH\TO\YOUR\v3c\src\config\config.php` and adjust the fields
-5.1. In `array_push( $admins array("","",""));` enter a valid email address, a forename and a surname (like the example in the config file).
-5.2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
-5.3. For `$host` enter "localhost"
-5.4. For `$database` enter your database name
-5.5. For `$user` your database user
-5.6. For `$password` your database users password (that ones you created above). Save the file.
+     1. In `array_push( $admins array("","",""));` enter a valid email address, a forename and a surname (like the example in the config file).
+     2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
+     3. For `$host` enter "localhost"
+     4. For `$database` enter your database name
+     5.5. For `$user` your database user
+     5.6. For `$password` your database users password (that ones you created above). Save the file.
 
 ## Set up a virtual host
 
@@ -42,7 +42,6 @@ The basic steps will be:
 2. Under Apache select “Config => Browse [Apache]”
 3. Go to conf/extra/httpd-vhosts.conf
 4. Copy & paste:
-
 ```
 NameVirtualHost v3c.dev
 <VirtualHost *:80>
@@ -57,7 +56,6 @@ NameVirtualHost v3c.dev
     </Directory>
 </VirtualHost>
 ```
-
 5. Adjust both occurences of the project path (C:\YOUR\PATH\TO\v3c) to your directory you created in above config
 6. Edit your hosts file (on Windows: C:\Windows\System32\drivers\etc\hosts)
 Add `127.0.0.1     v3c.dev`
