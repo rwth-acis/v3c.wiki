@@ -31,6 +31,12 @@ The basic steps will be:
 
 4. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
 5. Rename `PATH\TO\YOUR\v3c\src\config\config_placeholder.php` to `PATH\TO\YOUR\v3c\src\config\config.php` and adjust the fields
+5.1. In `array_push( $admins array("","",""));` enter a valid email address, a forename and a surname (like the example in the config file).
+5.2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
+5.3. For `$host` enter "localhost"
+5.4. For `$database` enter your database name
+5.5. For `$user` your database user
+5.6. For `$password` your database users password (that ones you created above). Save the file.
 
 ## Set up a virtual host
 
