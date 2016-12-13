@@ -36,7 +36,7 @@ NameVirtualHost v3c.dev
 </VirtualHost>
 ```
 
-5. Adjust to your directory you created in above config
+5. Adjust both occurences of the project path (C:\YOUR\PATH\TO\v3c) to your directory you created in above config
 6. Edit your hosts file (on Windows: C:\Windows\System32\drivers\etc\hosts)
 Add `127.0.0.1     v3c.dev`
 7. Restart Apache using XAMPP
