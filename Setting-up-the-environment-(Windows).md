@@ -11,6 +11,24 @@ The basic steps will be:
 
 2. Install XAMPP (if you haven't already) from https://www.apachefriends.org/de/index.html
 3. [Register a new Learning Layers account](https://api.learning-layers.eu/account/public/NewUser)
+
+* Create a Learning Layers account:
+     * create a account here https://api.learning-layers.eu/account/public/NewUser
+     * login under  https://api.learning-layers.eu/o/oauth2/login
+* Create a new Client
+     *  go to Developer>Self-service client registration>Register a new client
+     *  In Tab **Main** enter a client name and as **Redirect url** enter _http://v3c.dev/src/views/login_callback.php_
+     *  For **Application Type** select **Web**
+     *  Leave the other fields blank (for now)
+     *  In the **Access Tab** pick **implicit** as **Grant Types**
+     *  check refresh token
+     *  For **Response Types**, select **token, id_token** and **token id_token**
+     *  Uncheck everything else
+     *  In the **Credential, Crypto, Other** and **JSON tab**, you can leave everything as default
+     *  Save the settings
+     *  After that, Learning Layers will create your user’s **Client ID**
+     *  **Save the Client ID** somewhere, so you can enter it in your project’s config file later (like described below).
+
 4. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
 5. Rename `PATH\TO\YOUR\v3c\src\config\config_placeholder.php` to `PATH\TO\YOUR\v3c\src\config\config.php` and adjust the fields
 
