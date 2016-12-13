@@ -4,8 +4,8 @@ You can follow the general description of [General Project Setup](General Projec
 The basic steps will be:
 
 1. Clone the `git` repository <https://github.com/rwth-acis/v3c> (if you haven't already)
-     cd YOUR\PATH\TO\v3c
-     git clone https://github.com/rwth-acis/v3c.git
+     `cd YOUR\PATH\TO\v3c`
+     `git clone https://github.com/rwth-acis/v3c.git`
 2. Install XAMPP (if you haven't already) from https://www.apachefriends.org/de/index.html
 3. [Register a new Learning Layers account](https://api.learning-layers.eu/account/public/NewUser)
 4. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
