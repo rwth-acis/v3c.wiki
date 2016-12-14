@@ -10,4 +10,4 @@ For all these steps please visit the according site for your system:
 
 [Windows](Setting up the environment (Windows))
 
-[Linux](Setup Enviroment Linux)
+[Linux](Setting up the environment (Linux))
