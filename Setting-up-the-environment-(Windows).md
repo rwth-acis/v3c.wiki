@@ -1,8 +1,5 @@
 ## General Setup
 
-You can follow the general description of [General Project Setup](General Project Setup)
-The basic steps will be:
-
 1. Clone the `git` repository <https://github.com/rwth-acis/v3c> (if you haven't already)
 
      `cd $yourprojectpath\v3c`
@@ -28,7 +25,18 @@ The basic steps will be:
           *  After that, Learning Layers will create your user’s **Client ID**
           *  **Save the Client ID** somewhere, so you can enter it in your project’s config file later (like described below).
 4. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
-5. Rename `$yourprojectpath\v3c\src\config\config_placeholder.php` to `$yourprojectpath\v3c\src\config\config.php` and adjust the fields
+
+## Set up data base
+1. Open up XAMPP
+2. Start MySQL: Click on Start besides MySQL
+3. Go to phpMyAdmin: Click on Admin besides MySQL or visit [phpMyAdmin](http://localhost/phpmyadmin/) in your browser
+4. Create a database "v3c_database"
+5. Click on database and go to rights and create a new account "v3c" with hostname local. Make sure is granted the rights to the database you created.
+6. Run `v3c.sql` . You can do that by copying the content to the test field in the sql tab and execute it or you can use the import tab.
+7. Only for demo systems: Run `v3c-demo.sql` for demo data
+
+## Configuration
+1. Rename `$yourprojectpath\v3c\src\config\config_placeholder.php` to `$yourprojectpath\v3c\src\config\config.php` and adjust the fields
      1. In `array_push( $admins array("","",""));` enter a valid email address, a forename and a surname (like the example in the config file).
      2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
      3. For `$host` enter "localhost"
