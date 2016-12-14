@@ -5,7 +5,7 @@ The basic steps will be:
 
 1. Clone the `git` repository <https://github.com/rwth-acis/v3c> (if you haven't already)
 
-     `cd YOUR\PATH\TO\v3c`
+     `cd $yourprojectpath\v3c`
 
      `git clone https://github.com/rwth-acis/v3c.git`
 
@@ -28,7 +28,7 @@ The basic steps will be:
           *  After that, Learning Layers will create your user’s **Client ID**
           *  **Save the Client ID** somewhere, so you can enter it in your project’s config file later (like described below).
 4. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
-5. Rename `PATH\TO\YOUR\v3c\src\config\config_placeholder.php` to `PATH\TO\YOUR\v3c\src\config\config.php` and adjust the fields
+5. Rename `$yourprojectpath\v3c\src\config\config_placeholder.php` to `$yourprojectpath\v3c\src\config\config.php` and adjust the fields
      1. In `array_push( $admins array("","",""));` enter a valid email address, a forename and a surname (like the example in the config file).
      2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
      3. For `$host` enter "localhost"
@@ -45,19 +45,20 @@ The basic steps will be:
 ```
 NameVirtualHost v3c.dev
 <VirtualHost *:80>
-    DocumentRoot "C:\YOUR\PATH\TO\v3c"
+    DocumentRoot "$yourprojectpath\v3c"
     ServerName v3c.dev
 
 
-    <Directory "C:\YOUR\PATH\TO\v3c">
+    <Directory "$yourprojectpath\v3c">
         Require all granted
         AllowOverride All
         Options Indexes FollowSymLinks
     </Directory>
 </VirtualHost>
 ```
-5. Adjust both occurences of the project path (C:\YOUR\PATH\TO\v3c) to your directory you created in above config
+5. Adjust both occurences of the project path ($yourprojectpath\v3c) to your directory you created in above config
 6. Edit your hosts file (on Windows: C:\Windows\System32\drivers\etc\hosts)
 Add `127.0.0.1     v3c.dev`
 7. Restart Apache using XAMPP
+     * Besides Apache click Stop and then Start
 8. Visit [v3c.dev](http://v3c.dev) in your browser and you should already see the site running
