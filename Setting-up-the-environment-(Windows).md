@@ -1,4 +1,5 @@
 ## General Setup
+You will need a directory for hosting the Code. We will use $yourprojectpath to refer to this. Please always change that in the following steps to the directory you chose on your server.
 
 1. Clone the `git` repository <https://github.com/rwth-acis/v3c> (if you haven't already)
 
@@ -48,7 +49,7 @@
 
 1. Open up XAMPP
 2. Under Apache select “Config => Browse [Apache]”
-3. Go to conf/extra/httpd-vhosts.conf
+3. Go to `conf\extra\httpd-vhosts.conf`
 4. Copy & paste:
 ```
 NameVirtualHost v3c.dev
