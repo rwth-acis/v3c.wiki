@@ -4,6 +4,7 @@ Please make sure to install the following dependencies:
 2. mysql (mariadb)
 3. php
 4. php storm (optional ide, but still recommended)
+
 For guides on installation please visit
 [installation page for PHP, Apache and MySQL](Linux: Installation of PHP, Apache and MySQL)
 
