@@ -115,3 +115,23 @@ You will need a directory for hosting the Code. We will use $yourprojectpath to 
 3. [Registration](https://api.learning-layers.eu/o/oauth2/manage/dev/dynreg) of a the localhost-webpage in Learning Layers as described [here](https://github.com/learning-layers/openid-connect-button#step-1-register-page-as-openid-connect-client)
 
 
+## Set up data base
+To create the Projects database enter your project folder and start the mysql command line via terminal (mysql --user="yourusername" --password="yourpassword"). After that, just type in the commands in the given order:
+
+```sql
+CREATE USER v3c; (or any other name)
+CREATE DATABASE v3c_database; (or any other name)
+grant all privileges on v3c_database.* to 'v3c'@'localhost' identified by 'v3c';
+FLUSH PRIVILEGES;
+USE v3c_database; (your above created database name) 
+SOURCE v3c.sql (this will run the script named 'v3c.sql' inside the Project folder)
+SOURCE v3c-data.sql ( this will insert some dummy courses into your project. Only used for demo/testing)
+```
+## Configuration
+1. Rename `$yourprojectpath\v3c\src\config\config_placeholder.php` to `$yourprojectpath\v3c\src\config\config.php` and adjust the fields
+     1. In `array_push( $admins array("","",""));` enter a valid email address, a forename and a surname (like the example in the config file).
+     2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
+     3. For `$host` enter "localhost"
+     4. For `$database` enter your database name
+     5.5. For `$user` your database user
+     5.6. For `$password` your database users password (that ones you created above). Save the file.
