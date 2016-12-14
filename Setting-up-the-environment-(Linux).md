@@ -4,7 +4,8 @@ Please make sure to install the following dependencies:
 2. mysql (mariadb)
 3. php
 4. php storm (optional ide, but still recommended)
-For guides on installation please visit [installation page for PHP, Apache and MySQL](Linux: Installation of PHP, Apache and MySQL)
+For guides on installation please visit
+[installation page for PHP, Apache and MySQL](Linux: Installation of PHP, Apache and MySQL)
 
 ## General Setup
 You will need a directory for hosting the Code. We will use $yourprojectpath to refer to this. Please always change that in the following steps to the directory you chose on your server.
