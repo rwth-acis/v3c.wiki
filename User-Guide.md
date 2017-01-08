@@ -41,13 +41,13 @@ In your ROLE space you can see all participants in this course unit on the left 
 * Add a course:
       ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
       * click on "Add new course"
-        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.png)  
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.PNG)  
       * enter all you course data (1) and click save (2), your course is now known in the database 
-        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.png)
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.PNG)
       * you can now add course units by clicking on the button (1) or just leave it there by clicking on save (2)  
-        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse04.png)
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse04.PNG)
       * when adding course units you will now have to enter your course units data (1) and click save (2)
-        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.png)
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.PNG)
       * your new course unit is added at the main page and you can do the last steps for all 5 course units again
 * Changing a course:
       ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
