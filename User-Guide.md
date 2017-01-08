@@ -63,6 +63,9 @@ In your ROLE space you can see all participants in this course unit on the left 
 
 
 # Using V3C as Operator and Developer
+If you are a developer trying to change code, have a look into our [guide to setup the system](General Project Setup)
+
+If you are a developer follow these steps:
 * Login as descripted above
 * Create new widgets
 TODO 
