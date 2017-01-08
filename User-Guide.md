@@ -1,5 +1,7 @@
 To use the V3C Learning Platform independent from your user role you need to:
 * Create a Learning Layers account (descripted here: [General Project Setup](General Project Setup) )
+     * create a account here https://api.learning-layers.eu/account/public/NewUser
+     * login under  https://api.learning-layers.eu/o/oauth2/login
 * Goto v3c.dev
 * Sign in with your Learning Layers account
 
