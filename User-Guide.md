@@ -13,10 +13,10 @@ To use the V3C Learning Platform independent from your user role you need to:
 * Select the language (2) you want to use. This will be available an all sides
 * You can always go back to the main page by clicking on home (3)
 * Find your course:
-      * go to the course list at the bottom of the page (1)
-      * choose the topic you want to learn in and you will get to the course list
+      1. go to the course list at the bottom of the page (1)
+      2. choose the topic you want to learn in and you will get to the course list
         ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
-      * When clicking on the desired course unit you will be redirected to the ROLE space of the chosen course unit. Here you can choose the course also in your desired language.
+      3. When clicking on the desired course unit in your desired language you will be redirected to the ROLE space of the chosen course unit
 
 ## Work in workspace
 ![ROLE space example](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/Rolespace.png)
@@ -42,15 +42,15 @@ In your ROLE space you can see all participants in this course unit on the left 
 ## Add a course
 ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
 
-* click on "Add new course"
+1. click on "Add new course"
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.PNG)  
-* enter all you course data (1) and click save (2), your course is now known in the database 
+2. enter all you course data (1) and click save (2), your course is now known in the database 
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.PNG)
-* you can now add course units by clicking on the button (1) or just leave it there by clicking on save (2)  
+3. you can now add course units by clicking on the button (1) or just leave it there by clicking on save (2)  
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse04.PNG)
-* when adding course units you will now have to enter your course units data (1) and click save (2)
+4. when adding course units you will now have to enter your course units data (1) and click save (2)
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.PNG)
-* your new course unit is added at the main page and you can do the last steps for all 5 course units again
+5. your new course unit is added at the main page and you can do steps 3. and 4 for all 5 course units again
 
 ## Changing and deleting a course
 ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
