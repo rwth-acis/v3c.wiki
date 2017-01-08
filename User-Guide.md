@@ -30,8 +30,22 @@ In your ROLE space you can see all participants in this course unit on the left 
 
 
 # Using V3C as Customer
-TODO: When done in the project you will find here a complete guide for customers. The subsections will then be filled
-* Login as descripted above.
+* Login as descripted above and you will see the starting page
+![main page] (https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/basic_numbered.png)
+* Sign in (4) with your Learning Layers account
+* Select the language (2) you want to use. This will be available an all sides
+* You can always go back to the main page by clicking on home (3)
+* Find your course:
+      * go to the course list at the bottom of the page (1)
+      * choose the topic the course you want to add, change or delete is located at
+        ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
+* Add a course:
+      * click on "Add new course"
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.png)  
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.png)  
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse04.png)
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.png)    
+
 * Book a course
 TODO: 
 * how to add a new course
