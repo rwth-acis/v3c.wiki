@@ -60,13 +60,12 @@ In your ROLE space you can see all participants in this course unit on the left 
 
 
 # Using V3C as Operator and Developer
-TODO: When done in the project you will find here a complete guide for administrators and developers. The subsections will then be filled
-
 * Login as descripted above
 * Create new widgets
 TODO 
 * Pre-configure and deploying courses
 TODO 
 * how to create a course template
+TODO: Not yet done in the project
 
 
