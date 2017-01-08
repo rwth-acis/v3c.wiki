@@ -38,7 +38,7 @@ In your ROLE space you can see all participants in this course unit on the left 
 * Find your course:
       * go to the course list at the bottom of the page (1)
       * choose the topic the course you want to add, change or delete is located at
-* Add a course:
+## Add a course
       ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
       * click on "Add new course"
         ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.PNG)  
@@ -49,8 +49,9 @@ In your ROLE space you can see all participants in this course unit on the left 
       * when adding course units you will now have to enter your course units data (1) and click save (2)
         ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.PNG)
       * your new course unit is added at the main page and you can do the last steps for all 5 course units again
-* Changing a course:
-      ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
+## Changing and deleting a course
+![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
+* Change a course:
       * click on "edit" and edit your course as descripted in the "add course" part above
 * Delete a course:
       * click on "delete" beside your course
