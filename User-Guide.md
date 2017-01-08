@@ -1,9 +1,9 @@
 To use the V3C Learning Platform independent from your user role you need to:
-* Create a Learning Layers account (descripted here: [General Project Setup](General Project Setup) )
+1. Create a Learning Layers account (descripted here: [General Project Setup](General Project Setup) )
      * create a account here https://api.learning-layers.eu/account/public/NewUser
      * login under  https://api.learning-layers.eu/o/oauth2/login
-* Goto `v3c.dev`
-* Sign in with your Learning Layers account
+2. Goto `v3c.dev`
+3. Sign in with your Learning Layers account
 
 # Using V3C as Learner
 ## Enter workspace
@@ -42,15 +42,15 @@ In your ROLE space you can see all participants in this course unit on the left 
 ## Add a course
 ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
 
-1. click on "Add new course"
+1. Click on "Add new course"
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.PNG)  
-2. enter all you course data (1) and click save (2), your course is now known in the database 
+2. Enter all you course data (1) and click save (2), your course is now known in the database 
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.PNG)
-3. you can now add course units by clicking on the button (1) or just leave it there by clicking on save (2)  
+3. You can now add course units by clicking on the button (1) or just leave it there by clicking on save (2)  
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse04.PNG)
-4. when adding course units you will now have to enter your course units data (1) and click save (2)
+4. When adding course units you will now have to enter your course units data (1) and click save (2)
     ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.PNG)
-5. your new course unit is added at the main page and you can do steps 3. and 4 for all 5 course units again
+5. Your new course unit is added at the main page and you can do steps 3. and 4 for all 5 course units again
 
 ## Changing and deleting a course
 ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
