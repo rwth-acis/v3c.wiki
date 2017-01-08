@@ -7,7 +7,7 @@ To use the V3C Learning Platform independent from your user role you need to:
 3. Sign in with your Learning Layers account
 
 # Using V3C as Learner
-For video guide to using v3c please have a look [here](ttps://www.youtube.com/watch?v=1mAMnNiu8K4)
+For video guide to using v3c please have a look [here](https://www.youtube.com/watch?v=1mAMnNiu8K4)
 ## Enter workspace
 * Login as descripted above and you will see the starting page
 ![main page] (https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/basic_numbered.png)
