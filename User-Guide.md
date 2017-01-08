@@ -67,11 +67,10 @@ If you are a developer trying to change code, have a look into our [guide to set
 
 If you are a developer follow these steps:
 * Login as descripted above
-* Create new widgets
-TODO 
+
+TODO: This part is not yet done because the project does not include those steps yet. When done in the project you will find infos about:
+* How to create new widgets
 * Pre-configure and deploying courses
-TODO 
-* how to create a course template
-TODO: Not yet done in the project
+* How to create a course template
 
 
