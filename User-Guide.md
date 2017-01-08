@@ -38,19 +38,22 @@ In your ROLE space you can see all participants in this course unit on the left 
 * Find your course:
       * go to the course list at the bottom of the page (1)
       * choose the topic the course you want to add, change or delete is located at
-        ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
 * Add a course:
+      ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
       * click on "Add new course"
         ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.png)  
-        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.png)  
+      * enter all you course data (1) and click save (2), your course is now known in the database 
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse03.png)
+      * you can now add course units by clicking on the button (1) or just leave it there by clicking on save (2)  
         ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse04.png)
-        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.png)    
-
-* Book a course
-TODO: 
-* how to add a new course
-* how to use templates
-* how to copy a course for a new language
+      * when adding course units you will now have to enter your course units data (1) and click save (2)
+        ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse05.png)
+      * your new course unit is added at the main page and you can do the last steps for all 5 course units again
+* Changing a course:
+      ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
+      * click on "edit" and edit your course as descripted in the "add course" part above
+* Delete a course:
+      * click on "delete" beside your course
 
 
 # Using V3C as Operator and Developer
