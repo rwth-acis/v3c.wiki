@@ -68,8 +68,12 @@ If you are a developer trying to change code, have a look into our [guide to set
 If you are a developer follow these steps:
 * Login as descripted above
 
+## Widget arrangement
+This is still under construction. But in the future you can create a ROLE space in the v3c system like this:
+1. Go to http://localhost/src/views/arrwidgetmockup.php
+2. Drag and drop every widget you like from the tool books on the left to your space on the right
+
 TODO: This part is not yet done because the project does not include those steps yet. When done in the project you will find infos about:
-* How to create new widgets
 * Pre-configure and deploying courses
 * How to create a course template
 
