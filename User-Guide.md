@@ -5,6 +5,25 @@ To use the V3C Learning Platform independent from your user role you need to:
 * Goto v3c.dev
 * Sign in with your Learning Layers account
 
+# Using V3C as Learner
+## Enter workspace
+* Login as descripted above and you will see the starting page
+![main page] (https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/basic_numbered.png)
+* Sign in (4) with your Learning Layers account
+* Select the language (2) you want to use. This will be available an all sides
+* You can always go back to the main page by clicking on home (3)
+* Find your course:
+      * go to the course list at the bottom of the page (1)
+      * choose the topic you want to learn in and you will get to the course list
+        ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
+      * When clicking on the desired course unit you will be redirected to the ROLE space of the chosen course unit.
+## Work in workspace
+In your ROLE space you can see all participants in this course unit on the left and chat with them.
+On the top left corner you will see all available parts of the course unit. When you select a part you will see all components you will need. Depending on your course you will see slides, videos, etc.
+TODO: Here we might add some explanation of how to work with different widgets in the future, when the set of widgets is complete.
+
+
+
 # Using V3C as Customer
 TODO: When done in the project you will find here a complete guide for customers. The subsections will then be filled
 * Login as descripted above.
@@ -14,19 +33,6 @@ TODO:
 * how to use templates
 * how to copy a course for a new language
 
-
-# Using V3C as Learner
-## Enter workspace
-* Login as descripted above
-* Find your course:
-      * go to the course list at the bottom of the page
-      * choose the course and course unit you are currently working on
-      * When clicking on the desired course unit you will be redirected to the ROLE space of the chosen course unit.
-
-## Work in workspace
-In your ROLE space you can see all participants in this course unit on the left and chat with them.
-On the top left corner you will see all available parts of the course unit. When you select a part you will see all components you will need. Depending on your course you will see slides, videos, etc.
-TODO: Here we might add some explanation of how to work with different widgets in the future, when the set of widgets is complete.
 
 # Using V3C as Operator and Developer
 TODO: When done in the project you will find here a complete guide for administrators and developers. The subsections will then be filled
