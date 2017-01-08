@@ -40,7 +40,7 @@ In your ROLE space you can see all participants in this course unit on the left 
       * choose the topic the course you want to add, change or delete is located at
 
 ## Add a course
-      ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
+![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
       * click on "Add new course"
         ![adding course](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/addcourse02.PNG)  
       * enter all you course data (1) and click save (2), your course is now known in the database 
