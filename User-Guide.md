@@ -16,12 +16,15 @@ To use the V3C Learning Platform independent from your user role you need to:
       * go to the course list at the bottom of the page (1)
       * choose the topic you want to learn in and you will get to the course list
         ![course select page](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/courseselect.png)
-      * When clicking on the desired course unit you will be redirected to the ROLE space of the chosen course unit.
+      * When clicking on the desired course unit you will be redirected to the ROLE space of the chosen course unit. Here you can choose the course also in your desired language.
 
 ## Work in workspace
-In your ROLE space you can see all participants in this course unit on the left and chat with them.
-On the top left corner you will see all available parts of the course unit. When you select a part you will see all components you will need. Depending on your course you will see slides, videos, etc.
-TODO: Here we might add some explanation of how to work with different widgets in the future, when the set of widgets is complete.
+![ROLE space example](https://github.com/rwth-acis/v3c/blob/master/userguide_pictures/Rolespace.png)
+In your ROLE space you can see all participants in this course unit on the left and chat with them (2).
+
+On the top left corner you will see all available parts of the course unit (1).
+When you select a part you will see all components you will need for that part in the main part of the picture (3). Depending on your course you will see slides, videos, etc.
+
 
 
 
