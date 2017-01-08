@@ -5,18 +5,6 @@ To use the V3C Learning Platform independent from your user role you need to:
 * Goto v3c.dev
 * Sign in with your Learning Layers account
 
-# Using V3C as Operator and Developer
-TODO: When done in the project you will find here a complete guide for administrators and developers. The subsections will then be filled
-
-
-* Login as descripted above
-* Create new widgets
-TODO 
-* Pre-configure and deploying courses
-TODO 
-* how to create a course template
-
-
 # Using V3C as Customer
 TODO: When done in the project you will find here a complete guide for customers. The subsections will then be filled
 * Login as descripted above.
@@ -39,3 +27,15 @@ TODO:
 In your ROLE space you can see all participants in this course unit on the left and chat with them.
 On the top left corner you will see all available parts of the course unit. When you select a part you will see all components you will need. Depending on your course you will see slides, videos, etc.
 TODO: Here we might add some explanation of how to work with different widgets in the future, when the set of widgets is complete.
+
+# Using V3C as Operator and Developer
+TODO: When done in the project you will find here a complete guide for administrators and developers. The subsections will then be filled
+
+* Login as descripted above
+* Create new widgets
+TODO 
+* Pre-configure and deploying courses
+TODO 
+* how to create a course template
+
+
