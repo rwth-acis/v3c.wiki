@@ -38,7 +38,7 @@ You will need a directory for hosting the Code. We will use $yourprojectpath to 
 
 
 ## Set up data base
-To create the Projects database enter your project folder and start the mysql command line via terminal (mysql --user="yourusername" --password="yourpassword"). After that, just type in the commands in the given order:
+To create the Projects database enter your project folder and start the mysql command line via terminal (`mysql --user="yourusername" --password="yourpassword"`). After that, just type in the commands in the given order:
 
 ```sql
 CREATE USER v3c; (or any other name)
