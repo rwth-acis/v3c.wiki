@@ -1,6 +1,6 @@
-## installing appache on linux(fedora):
+## Installing Apache on Linux (Fedora):
 
-1. install appache
+1. Install Apache
 ```{r, engine='bash', count_lines}
  sudo dnf install httpd
 ```
@@ -14,7 +14,7 @@
  sudo systemctl status httpd.service
 ```
 
-## add access to local machin over HTTP/HTTPS to firewall:
+## Add access to local machine over HTTP/HTTPS to firewall:
 ```{r, engine='bash', count_lines}
 sudo firewall-cmd --permanent --add-service=http
 sudo firewall-cmd --permanent --add-service=https
@@ -25,13 +25,13 @@ Also reload the system firewall config as follows:
 sudo systemctl reload firewalld
 ```
 
-## Installing mariadb (replacement for mysql):
+## Installing MariaDB (replacement for MySQL):
 
 1. install mariadb repo
 ```{r, engine='bash', count_lines}
  sudo dnf install mariadb-server
 ```
-2. Add mariadb to autostart (optional, but recommended):
+2. Add MariaDB to autostart (optional, but recommended):
 ```{r, engine='bash', count_lines}
  sudo systemctl enable mariadb.service
 ```
@@ -40,24 +40,24 @@ sudo systemctl reload firewalld
  sudo systemctl status mariadb.service
 ```
 
-## Installing php:
+## Installing PHP:
 
-1. install php repo
+1. Install PHP repo
 ```{r, engine='bash', count_lines}
  sudo dnf install php php-commonr
 ```
 
-2. install further php tools:
+2. Install further PHP tools:
 ```{r, engine='bash', count_lines}
  sudo dnf install php-mysql php-gd php-cli php-mbstring
 ```
 
-3. restart httpd
+3. Restart httpd
 ```{r, engine='bash', count_lines}
  sudo systemctl restart httpd 
 ```
 
-# Setting up mariadb:
+# Setting up MariaDB:
 
 start setup with following command:
 ```{r, engine='bash', count_lines}
