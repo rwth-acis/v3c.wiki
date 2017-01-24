@@ -1,9 +1,9 @@
 Please make sure to install the following dependencies:
 
-1. Appache
-2. mysql (mariadb)
-3. php
-4. php storm (optional ide, but still recommended)
+1. Apache
+2. MySQL (mariadb)
+3. PHP
+4. PhpStorm (optional IDE, but still recommended)
 
 For guides on installation please visit
 [Linux: Installation of PHP, Apache and MySQL](Installation of PHP, Apache and MySQL (Linux))
