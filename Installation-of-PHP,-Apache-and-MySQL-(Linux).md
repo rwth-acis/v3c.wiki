@@ -61,7 +61,7 @@ sudo systemctl reload firewalld
 
 start setup with following command:
 ```{r, engine='bash', count_lines}
- mysql_install_db 
+ sudo mysql_install_db 
 ```
 
 Follow the instructions of the setup. leave everything default. If you running the script the first time, your passwort is blank
