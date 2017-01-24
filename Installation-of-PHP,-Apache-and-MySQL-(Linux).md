@@ -1,20 +1,20 @@
 ## Installing Apache on Linux (Fedora):
 
-1. Install Apache
+1 Install Apache
 ```{r, engine='bash', count_lines}
  sudo dnf install httpd
 ```
-2. Set httpd on autostart (optional, but recommended):
+2 Set httpd on autostart (optional, but recommended):
 ```{r, engine='bash', count_lines}
  sudo systemctl start httpd.service
 ```
 
-3. Check if service is running
+3 Check if service is running
 ```{r, engine='bash', count_lines}
  sudo systemctl status httpd.service
 ```
 
-## Add access to local machine over HTTP/HTTPS to firewall:
+## Add access to local machine over HTTP/HTTPS to Firewall:
 ```{r, engine='bash', count_lines}
 sudo firewall-cmd --permanent --add-service=http
 sudo firewall-cmd --permanent --add-service=https
@@ -44,7 +44,7 @@ sudo systemctl reload firewalld
 
 1. Install PHP repo
 ```{r, engine='bash', count_lines}
- sudo dnf install php php-commonr
+ sudo dnf install php php-common
 ```
 
 2. Install further PHP tools:
