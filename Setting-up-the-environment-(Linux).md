@@ -23,7 +23,7 @@ You will need a directory for hosting the Code. We will use $yourprojectpath to 
           * login under  https://api.learning-layers.eu/o/oauth2/login
      * Create a new Client
           *  go to Developer>Self-service client registration>Register a new client
-          *  In Tab **Main** enter a client name and as **Redirect url** enter http://v3c.dev/src/views/login_callback.php_
+          *  In Tab **Main** enter a client name and as **Redirect url** enter http://v3c.dev/src/views/login_callback.php
           *  For **Application Type** select **Web**
           *  Leave the other fields blank (for now)
           *  In the **Access Tab** pick **implicit** as **Grant Types**
