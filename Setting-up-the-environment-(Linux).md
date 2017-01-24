@@ -55,5 +55,5 @@ SOURCE v3c-data.sql ( this will insert some dummy courses into your project. Onl
      2. For `$oidcClientId` enter the Client ID from learning layers (that one you created above).
      3. For `$host` enter "localhost"
      4. For `$database` enter your database name
-     5.5. For `$user` your database user
-     5.6. For `$password` your database users password (that ones you created above). Save the file.
+     5. For `$user` your database user
+     6. For `$password` your database users password (that ones you created above). Save the file.
