@@ -25,6 +25,9 @@ This is still under construction. But in the future you can create a ROLE space 
 3. Position the widgets in your ROLE space (2) as you like.
 4. Delete a widget by draging and dropping it from the ROLE space into the bin (3).
 
+## Localization
+Too add a new or edit languages, please have a look [here](Localization (i18n))
+
 ## Future Parts
 This part is not yet done because the project does not include these steps yet. When done in the project you will find infos about:
 * Pre-configure and deploying courses
