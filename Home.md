@@ -1,7 +1,7 @@
 # Welcome to the V3C Wiki!
 
 ## User Guide
-[User Guide](User Guide)
+[User Guide for Learner and Customer](User Guide)
 
 [User Guide for Developers](User Guide for Developers)
 
