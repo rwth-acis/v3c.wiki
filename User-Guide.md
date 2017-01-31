@@ -6,6 +6,8 @@ To use the V3C Learning Platform independent from your user role you need to:
 2. Goto `v3c.dev`
 3. Sign in with your Learning Layers account
 
+You can find here the user guide for users. If you are a developer, please have a look [here](User Guide for Developers)
+
 # Using V3C as Learner
 For video guide to using v3c please have a look [here](https://www.youtube.com/watch?v=1mAMnNiu8K4)
 ## Enter workspace
