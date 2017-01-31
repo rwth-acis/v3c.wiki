@@ -1,7 +1,8 @@
 # Welcome to the V3C Wiki!
 
-## User guide
+## User Guide
 [User Guide](User Guide)
+[User Guide for Developers](User Guide for Developers)
 
 ## Setting Up V3C
 - [General Project Setup](General Project Setup)
