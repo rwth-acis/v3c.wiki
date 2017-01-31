@@ -5,8 +5,10 @@ Please make sure to install the following dependencies:
 3. PHP
 4. PhpStorm (optional IDE, but still recommended)
 
-For guides on installation please visit
-[Linux: Installation of PHP, Apache and MySQL](Installation of PHP, Apache and MySQL (Linux))
+For guides on installation please visit depending of your server:
+* [Linux(Fedora) : Installation of PHP, Apache and MySQL](Installation of PHP, Apache and MySQL (Fedora))
+* [Linux(Ubuntu) : Installation of PHP, Apache and MySQL](Installation of PHP, Apache and MySQL (Ubuntu))
+ 
 
 ## General Setup
 You will need a directory for hosting the Code. We will use $yourprojectpath to refer to this. Please always change that in the following steps to the directory you chose on your server.
