@@ -71,3 +71,6 @@ Add `127.0.0.1     v3c.dev`
 7. Restart Apache using XAMPP
      * Besides Apache click Stop and then Start
 8. Visit [v3c.dev](http://v3c.dev) in your browser and you should already see the site running
+
+
+# Congratulations, you now have V3C up and running!
