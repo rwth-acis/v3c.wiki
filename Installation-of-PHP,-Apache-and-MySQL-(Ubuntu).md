@@ -1,5 +1,7 @@
 CURRENTLY JUST COPY OF FEDORA!!!
 
+The following instructions are based on an Ubuntu 16.04 installed under Oracle VM Virtual Box. Other versions might have different commands to install all parts.
+
 ## Installing Apache on Linux (Fedora):
 
 1  Install Apache
@@ -43,6 +45,7 @@ sudo systemctl reload firewalld
 ```
 
 ## Installing PHP:
+v3c uses PHP 5 and PHP 7 is not supported. If you already have PHP 7, please make sure to change to PHP 5 for v3c.
 
 1  Install PHP repo
 ```{r, engine='bash', count_lines}
