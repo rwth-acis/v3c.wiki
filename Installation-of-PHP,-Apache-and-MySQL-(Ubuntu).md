@@ -45,7 +45,7 @@ sudo systemctl reload firewalld
 ```
 
 ## Installing PHP:
-v3c uses PHP 5 and PHP 7 is not supported. If you already have PHP 7, please make sure to change to PHP 5 for v3c.
+v3c uses PHP 5 and does not support PHP 7. If you already use PHP 7, please make sure to downgrade to PHP 5 for v3c.
 
 1  Install PHP repo
 ```{r, engine='bash', count_lines}
