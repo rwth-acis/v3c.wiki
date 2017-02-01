@@ -59,3 +59,6 @@ SOURCE v3c-data.sql ( this will insert some dummy courses into your project. Onl
      4. For `$database` enter your database name
      5. For `$user` your database user
      6. For `$password` your database users password (that ones you created above). Save the file.
+
+
+# Congratulations, you now have V3C up and running!
