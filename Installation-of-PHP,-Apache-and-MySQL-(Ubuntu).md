@@ -1,12 +1,11 @@
-CURRENTLY JUST COPY OF FEDORA!!!
-
 The following instructions are based on an Ubuntu 16.04 installed under Oracle VM Virtual Box. Other versions might have different commands to install all parts.
 
 ## Installing Apache on Linux (Fedora):
 
 1  Install Apache
 ```{r, engine='bash', count_lines}
- sudo dnf install httpd
+    sudo apt-get update
+    sudo apt-get install apache2
 ```
 2  Set httpd on autostart (optional, but recommended):
 ```{r, engine='bash', count_lines}
@@ -29,19 +28,11 @@ Also reload the system firewall config as follows:
 sudo systemctl reload firewalld
 ```
 
-## Installing MariaDB (replacement for MySQL):
+## Installing MySQL
 
-1  install mariadb repo
+1  install mysql repo
 ```{r, engine='bash', count_lines}
- sudo dnf install mariadb-server
-```
-2  Add MariaDB to autostart (optional, but recommended):
-```{r, engine='bash', count_lines}
- sudo systemctl enable mariadb.service
-```
-3  Check if service is running:
-```{r, engine='bash', count_lines}
- sudo systemctl status mariadb.service
+ sudo apt-get install mysql-server
 ```
 
 ## Installing PHP:
@@ -49,37 +40,18 @@ v3c uses PHP 5 and does not support PHP 7. If you already use PHP 7, please make
 
 1  Install PHP repo
 ```{r, engine='bash', count_lines}
- sudo dnf install php php-common
+ sudo add-apt-repository ppa:ondrej/php
+ sudo apt-get update
+ sudo apt-get install php5.6
 ```
 
 2  Install further PHP tools:
 ```{r, engine='bash', count_lines}
- sudo dnf install php-mysql php-gd php-cli php-mbstring
+ sudo dnf install php5.6-mysql php5.6-gd php5.6-cli ph5.6p-mbstring
 ```
 
-3  Restart httpd
+3  Restart apache
 ```{r, engine='bash', count_lines}
- sudo systemctl restart httpd 
+ sudo systemctl restart apache2
 ```
 
-# Setting up MariaDB:
-
-start setup with following command:
-```{r, engine='bash', count_lines}
- sudo mysql_install_db 
-```
-
-Follow the instructions of the setup. leave everything default. If you running the script the first time, your passwort is blank
-
-```mysql
-Change the root password? [Y/n] n
-
-Remove anonymous users? [Y/n] y
-
-Disallow root login remotely? [Y/n] y
-
-Remove test database and access to it? [Y/n] y
-
-
-Reload privilege tables now? [Y/n] y
-```
